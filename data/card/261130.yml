@@ -1,0 +1,231 @@
+about:
+  description: "Kimi Code CLI  —  The Starting Point for Next-Gen Agents"
+  license: MIT
+  homepage: https://www.kimi.com/code/docs/
+  head: 1bf92ea
+  archived: false
+  latestVersion: "kimi-code-desktop@1.6.0-canary.20261130105144-1bf92ea"
+  latestRelease: "@moonshot-ai/kimi-code@2.8.1"
+  latestPrerelease: "kimi-code-desktop@1.6.0-canary.20261130105144-1bf92ea"
+  collectedAt: 2026-11-30T11:10:35Z
+timeline:
+  created: 2026-05-22
+  lastCommit: 2026-11-30
+  lastVersion: 2026-11-30
+  lastRelease: 2026-11-26
+  lastPrerelease: 2026-11-30
+popularity:
+  star: 8329
+  watcher: 38
+  fork: 1418
+  release: 154
+  contributor: 68
+  pullRequest: 3883
+  issue: 1829
+language:
+  TypeScript: 46570644
+  Vue: 2906300
+  JavaScript: 881207
+  CSS: 141541
+  C: 37456
+  Shell: 27949
+  HTML: 23739
+  Objective-C++: 16198
+  Python: 11133
+  Nix: 9370
+  Swift: 7290
+  PowerShell: 6734
+  Objective-C: 5876
+  C++: 5172
+  NSIS: 2527
+  Dockerfile: 992
+  Makefile: 693
+totalBytes: 50654821
+recent:
+  last30d:
+    since: 2026-10-31
+    release: 66
+    mergedPR: 640
+    openPR: 174
+    closedIssue: 29
+    openIssue: 189
+    commit: 451
+  last60d:
+    since: 2026-10-01
+    release: 73
+    mergedPR: 812
+    openPR: 242
+    closedIssue: 45
+    openIssue: 353
+    commit: 623
+  last90d:
+    since: 2026-09-01
+    release: 84
+    mergedPR: 1097
+    openPR: 280
+    closedIssue: 83
+    openIssue: 582
+    commit: 827
+  last180d:
+    since: 2026-06-03
+    release: 100
+    mergedPR: 2297
+    openPR: 636
+    closedIssue: 363
+    openIssue: 1334
+    commit: 2006
+  last360d:
+    since: 2025-12-05
+    release: 100
+    mergedPR: 2484
+    openPR: 645
+    closedIssue: 452
+    openIssue: 1377
+    commit: 2251
+  last720d:
+    since: 2024-12-10
+    release: 100
+    mergedPR: 2484
+    openPR: 645
+    closedIssue: 452
+    openIssue: 1377
+    commit: 2251
+total:
+  release: 154
+  mergedPR: 2485
+  openPR: 645
+  closedIssue: 452
+  openIssue: 1377
+  commit: 2251
+---
+path: /home/runner/.x-repo/github.com/MoonshotAI/kimi-code
+collectedAt: 2026-11-30T11:11:06Z
+loc:
+  TypeScript:
+    code: 1083898
+    comments: 12428
+    blanks: 118993
+    files: 5353
+  Json:
+    code: 32641
+    comments: 0
+    blanks: 3
+    files: 111
+  Yaml:
+    code: 22243
+    comments: 11
+    blanks: 1833
+    files: 5
+  JavaScript:
+    code: 18945
+    comments: 4
+    blanks: 1573
+    files: 160
+  Tsx:
+    code: 13219
+    comments: 0
+    blanks: 1195
+    files: 104
+  Vue:
+    code: 6886
+    comments: 177
+    blanks: 787
+    files: 296
+  Css:
+    code: 3195
+    comments: 517
+    blanks: 224
+    files: 25
+  Svg:
+    code: 788
+    comments: 3
+    blanks: 2
+    files: 141
+  C:
+    code: 714
+    comments: 11
+    blanks: 72
+    files: 5
+  Python:
+    code: 581
+    comments: 4
+    blanks: 75
+    files: 2
+  Sh:
+    code: 538
+    comments: 117
+    blanks: 89
+    files: 8
+  Html:
+    code: 346
+    comments: 3
+    blanks: 0
+    files: 26
+  ObjectiveCpp:
+    code: 341
+    comments: 0
+    blanks: 30
+    files: 3
+  CHeader:
+    code: 333
+    comments: 6
+    blanks: 30
+    files: 3
+  Nix:
+    code: 232
+    comments: 30
+    blanks: 23
+    files: 1
+  Swift:
+    code: 164
+    comments: 0
+    blanks: 23
+    files: 2
+  PowerShell:
+    code: 142
+    comments: 0
+    blanks: 3
+    files: 1
+  ObjectiveC:
+    code: 125
+    comments: 0
+    blanks: 7
+    files: 1
+  Cpp:
+    code: 124
+    comments: 0
+    blanks: 6
+    files: 1
+  Toml:
+    code: 39
+    comments: 440
+    blanks: 70
+    files: 1
+  Makefile:
+    code: 34
+    comments: 8
+    blanks: 25
+    files: 1
+  Xml:
+    code: 29
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 19562
+    blanks: 10228
+    files: 296
+  Text:
+    code: 0
+    comments: 13706
+    blanks: 541
+    files: 18
+total:
+  code: 1259415
+  comments: 47264
+  blanks: 141189
+  files: 6565
+---
+
+---
