@@ -14,14 +14,14 @@ x install kimi-code
 
 ## Code insight
 
-Total: **1,247,765** lines of code across **5922** files in the top 5 languages.
+Total: **1,266,299** lines of code across **6027** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 1,139,776 | 12,452 | 124,746 | 5528 |
-| Json | 36,495 | 0 | 3 | 115 |
-| Yaml | 22,280 | 11 | 1,834 | 5 |
-| JavaScript | 19,926 | 4 | 1,630 | 168 |
+| TypeScript | 1,155,472 | 12,455 | 126,630 | 5618 |
+| Json | 36,797 | 0 | 3 | 118 |
+| Yaml | 23,042 | 11 | 1,827 | 5 |
+| JavaScript | 21,692 | 6 | 1,779 | 180 |
 | Tsx | 13,906 | 0 | 1,251 | 106 |
 
 ## Source
@@ -32,50 +32,51 @@ Total: **1,247,765** lines of code across **5922** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `kimi-code-desktop@1.6.0-canary.20261202155555-262d0ce` (2026-11-26)
-- **Last commit**: 2026-12-02
-- **Assets in release**: 17
+- **Latest**: `@moonshot-ai/kimi-code@2.9.1-canary.20261204020453-af18509` (2026-12-03)
+- **Last commit**: 2026-12-04
+- **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 8,346 · **Forks**: 1,425 · **Open issues**: 1,835 · **Contributors**: 68
+- **Stars**: 8,357 · **Forks**: 1,426 · **Open issues**: 1,845 · **Contributors**: 68
 
 ## Totals (cumulative)
 
-- **Releases**: 160 · **Merged PRs**: 2559 · **Open PRs**: 636 · **Closed issues**: 455 · **Open issues**: 1380 · **Commits**: 2325
+- **Releases**: 169 · **Merged PRs**: 2649 · **Open PRs**: 616 · **Closed issues**: 455 · **Open issues**: 1390 · **Commits**: 2406
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 72 | 701 | 167 | 30 | 177 | 525 |
-| last60d | 2026-10-03 | 79 | 886 | 244 | 46 | 352 | 697 |
-| 90d | 2026-09-03 | 88 | 1131 | 278 | 77 | 565 | 901 |
-| last180d | 2026-06-05 | 100 | 2324 | 624 | 347 | 1326 | 2080 |
-| 360d | 2025-12-07 | 100 | 2558 | 636 | 455 | 1380 | 2325 |
-| last720d | 2024-12-12 | 100 | 2558 | 636 | 455 | 1380 | 2325 |
+| 30d | 2026-11-04 | 81 | 769 | 159 | 28 | 170 | 0 |
+| last60d | 2026-10-05 | 88 | 976 | 228 | 45 | 356 | 0 |
+| 90d | 2026-09-05 | 96 | 1209 | 261 | 75 | 561 | 0 |
+| last180d | 2026-06-07 | 100 | 2411 | 600 | 342 | 1325 | 0 |
+| 360d | 2025-12-09 | 100 | 2648 | 616 | 455 | 1390 | 0 |
+| last720d | 2024-12-14 | 100 | 2648 | 616 | 455 | 1390 | 2406 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [builder-debug.yml](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/builder-debug.yml) | 841 B | `other` |
-| [KimiCode-1.5.1-linux-amd64.deb](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/KimiCode-1.5.1-linux-amd64.deb) | 111.7 MiB | `native/linux/x64` |
-| [KimiCode-1.5.1-linux-x86_64.AppImage](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/KimiCode-1.5.1-linux-x86_64.AppImage) | 138.3 MiB | `native/linux/x64` |
-| [KimiCode-1.5.1-linux-x86_64.rpm](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/KimiCode-1.5.1-linux-x86_64.rpm) | 99.3 MiB | `native/linux/x64` |
-| [KimiCode-1.5.1-mac-arm64.dmg](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/KimiCode-1.5.1-mac-arm64.dmg) | 135.0 MiB | `other` |
-| [KimiCode-1.5.1-mac-arm64.dmg.blockmap](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/KimiCode-1.5.1-mac-arm64.dmg.blockmap) | 146.6 KiB | `other` |
-| [KimiCode-1.5.1-mac-arm64.zip](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/KimiCode-1.5.1-mac-arm64.zip) | 133.5 MiB | `other` |
-| [KimiCode-1.5.1-mac-arm64.zip.blockmap](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/KimiCode-1.5.1-mac-arm64.zip.blockmap) | 144.1 KiB | `other` |
-| [KimiCode-1.5.1-mac-x64.dmg](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/KimiCode-1.5.1-mac-x64.dmg) | 140.7 MiB | `other` |
-| [KimiCode-1.5.1-mac-x64.dmg.blockmap](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/KimiCode-1.5.1-mac-x64.dmg.blockmap) | 152.7 KiB | `other` |
-| [KimiCode-1.5.1-mac-x64.zip](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/KimiCode-1.5.1-mac-x64.zip) | 139.2 MiB | `other` |
-| [KimiCode-1.5.1-mac-x64.zip.blockmap](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/KimiCode-1.5.1-mac-x64.zip.blockmap) | 149.5 KiB | `other` |
-| [KimiCode-1.5.1-win-x64.exe](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/KimiCode-1.5.1-win-x64.exe) | 127.7 MiB | `other` |
-| [KimiCode-1.5.1-win-x64.exe.blockmap](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/KimiCode-1.5.1-win-x64.exe.blockmap) | 137.0 KiB | `other` |
-| [latest-linux.yml](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/latest-linux.yml) | 717 B | `other` |
-| [latest-mac.yml](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/latest-mac.yml) | 855 B | `other` |
-| [latest.yml](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.5.1/latest.yml) | 349 B | `other` |
+| [builder-debug.yml](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/builder-debug.yml) | 841 B | `other` |
+| [KimiCode-1.6.0-linux-amd64.deb](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/KimiCode-1.6.0-linux-amd64.deb) | 111.7 MiB | `native/linux/x64` |
+| [KimiCode-1.6.0-linux-x86_64.AppImage](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/KimiCode-1.6.0-linux-x86_64.AppImage) | 138.5 MiB | `native/linux/x64` |
+| [KimiCode-1.6.0-linux-x86_64.rpm](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/KimiCode-1.6.0-linux-x86_64.rpm) | 99.4 MiB | `native/linux/x64` |
+| [KimiCode-1.6.0-mac-arm64.dmg](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/KimiCode-1.6.0-mac-arm64.dmg) | 135.2 MiB | `other` |
+| [KimiCode-1.6.0-mac-arm64.dmg.blockmap](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/KimiCode-1.6.0-mac-arm64.dmg.blockmap) | 145.5 KiB | `other` |
+| [KimiCode-1.6.0-mac-arm64.zip](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/KimiCode-1.6.0-mac-arm64.zip) | 133.7 MiB | `other` |
+| [KimiCode-1.6.0-mac-arm64.zip.blockmap](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/KimiCode-1.6.0-mac-arm64.zip.blockmap) | 144.3 KiB | `other` |
+| [KimiCode-1.6.0-mac-x64.dmg](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/KimiCode-1.6.0-mac-x64.dmg) | 140.9 MiB | `other` |
+| [KimiCode-1.6.0-mac-x64.dmg.blockmap](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/KimiCode-1.6.0-mac-x64.dmg.blockmap) | 151.7 KiB | `other` |
+| [KimiCode-1.6.0-mac-x64.zip](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/KimiCode-1.6.0-mac-x64.zip) | 139.4 MiB | `other` |
+| [KimiCode-1.6.0-mac-x64.zip.blockmap](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/KimiCode-1.6.0-mac-x64.zip.blockmap) | 149.7 KiB | `other` |
+| [KimiCode-1.6.0-win-x64.exe](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/KimiCode-1.6.0-win-x64.exe) | 145.6 MiB | `other` |
+| [KimiCode-1.6.0-win-x64.exe.blockmap](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/KimiCode-1.6.0-win-x64.exe.blockmap) | 155.1 KiB | `other` |
+| [latest-linux.yml](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/latest-linux.yml) | 717 B | `other` |
+| [latest-mac.yml](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/latest-mac.yml) | 855 B | `other` |
+| [latest.yml](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/latest.yml) | 349 B | `other` |
+| [Windows-Bash-Sources.tar](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/Windows-Bash-Sources.tar) | 303.1 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -86,4 +87,4 @@ Install metadata for kimi-code lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:20:14Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T02:52:40Z._
