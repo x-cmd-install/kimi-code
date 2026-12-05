@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 841,
       "digest": "sha256:0eda0e587d5d254c1a2d788eabdae4e44f02de4cc86a93225d1ac92cd481d8cc",
-      "download_count": 4,
+      "download_count": 14,
       "created_at": "2026-12-03T12:32:56Z",
       "updated_at": "2026-12-03T12:32:57Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/builder-debug.yml"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 117164856,
       "digest": "sha256:784c262e026657ccfa818016c3bbb5d025a0964af44f3b248d68657fd8d078b7",
-      "download_count": 13,
+      "download_count": 42,
       "created_at": "2026-12-03T12:32:34Z",
       "updated_at": "2026-12-03T12:32:53Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/KimiCode-1.6.0-linux-amd64.deb"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 145190444,
       "digest": "sha256:240f4aeced1972467320041fd7d822cb7228b8c71ee2f2af190fb73894d8f5da",
-      "download_count": 17,
+      "download_count": 29,
       "created_at": "2026-12-03T12:32:34Z",
       "updated_at": "2026-12-03T12:32:55Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/KimiCode-1.6.0-linux-x86_64.AppImage"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 104195593,
       "digest": "sha256:156d18c87febb4ec513ac58c369695265ee4799c5208889bd415e83a4a3b219c",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-03T12:32:34Z",
       "updated_at": "2026-12-03T12:32:52Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/KimiCode-1.6.0-linux-x86_64.rpm"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 141770495,
       "digest": "sha256:14cbe6e06ab7e8bd8ccd26a132f2801ad2630c88c73f9aa68d62c72876012b03",
-      "download_count": 12,
+      "download_count": 21,
       "created_at": "2026-12-03T12:32:34Z",
       "updated_at": "2026-12-03T12:32:55Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/KimiCode-1.6.0-mac-arm64.dmg"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 149010,
       "digest": "sha256:a9b6f0680f11bcb579266a85218f844d28ad4be963ed589e61cec8d9d0bb0d60",
-      "download_count": 6,
+      "download_count": 16,
       "created_at": "2026-12-03T12:32:34Z",
       "updated_at": "2026-12-03T12:32:34Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/KimiCode-1.6.0-mac-arm64.dmg.blockmap"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 140174365,
       "digest": "sha256:ad16804a2926ad31b74c728b0e8b0787294334de7cddebc68a9b2794e94c890f",
-      "download_count": 3,
+      "download_count": 11,
       "created_at": "2026-12-03T12:32:35Z",
       "updated_at": "2026-12-03T12:32:50Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/KimiCode-1.6.0-mac-arm64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 147728,
       "digest": "sha256:68594c086f6fe82fe930380416398fc2da289de48d5ee0d6e7959dc982094e08",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-03T12:32:50Z",
       "updated_at": "2026-12-03T12:32:50Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/KimiCode-1.6.0-mac-arm64.zip.blockmap"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 147716856,
       "digest": "sha256:df8c99e5acbb6ba848bf7ae1ffbe947dcb629fcf60a3ba70a3b07a62b6ebc9c6",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-12-03T12:32:51Z",
       "updated_at": "2026-12-03T12:33:06Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/KimiCode-1.6.0-mac-x64.dmg"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 155340,
       "digest": "sha256:1c96ec4f0411ca7e5ba64a9099244d3cb39a4991f754321c0d28242bbfc495ce",
-      "download_count": 4,
+      "download_count": 6,
       "created_at": "2026-12-03T12:32:53Z",
       "updated_at": "2026-12-03T12:32:53Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/KimiCode-1.6.0-mac-x64.dmg.blockmap"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 146144399,
       "digest": "sha256:454deb675a0dc411c5dbdd8f7349b9fa8cef767ee64048a92a7e45e3dccdb469",
-      "download_count": 3,
+      "download_count": 6,
       "created_at": "2026-12-03T12:32:53Z",
       "updated_at": "2026-12-03T12:33:09Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/KimiCode-1.6.0-mac-x64.zip"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 153276,
       "digest": "sha256:a122ee1046226ddab236ad56405a6a9c3e799ba1f79e70e0e0a112d341bc88b5",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-03T12:32:54Z",
       "updated_at": "2026-12-03T12:32:54Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/KimiCode-1.6.0-mac-x64.zip.blockmap"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 152686536,
       "digest": "sha256:2f7e4002cee16f00c285fba0f1f8b4433bbc425779cf5a80c0dcc76e42f63e07",
-      "download_count": 21,
+      "download_count": 88,
       "created_at": "2026-12-03T12:32:55Z",
       "updated_at": "2026-12-03T12:33:10Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/KimiCode-1.6.0-win-x64.exe"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 158778,
       "digest": "sha256:e63c694ade8a2974c61ce33727f6f5117a448ab9affe672ade96d0ad59cc1d10",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-03T12:32:56Z",
       "updated_at": "2026-12-03T12:32:56Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/KimiCode-1.6.0-win-x64.exe.blockmap"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 717,
       "digest": "sha256:8d52ad95e0d24f37df25e8f572fed8e7c689ce798ff6abc0096daad25cdcc6d1",
-      "download_count": 4,
+      "download_count": 14,
       "created_at": "2026-12-03T12:32:57Z",
       "updated_at": "2026-12-03T12:32:57Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/latest-linux.yml"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 855,
       "digest": "sha256:a8010b7e64ab43acc272374aac0e5ec0c858064c7e51a6eecd350688780e1bb4",
-      "download_count": 4,
+      "download_count": 7,
       "created_at": "2026-12-03T12:32:58Z",
       "updated_at": "2026-12-03T12:32:58Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/latest-mac.yml"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 349,
       "digest": "sha256:69d0b47750c361299f876eec2e2c2f943e41152bf91a278a598375f481b20974",
-      "download_count": 4,
+      "download_count": 22,
       "created_at": "2026-12-03T12:32:59Z",
       "updated_at": "2026-12-03T12:32:59Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/latest.yml"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 317843968,
       "digest": "sha256:82a5c59f6ca3091b3f2a0d314322598b58e17d55aba4a8e547706a0bd928b4e1",
-      "download_count": 5,
+      "download_count": 9,
       "created_at": "2026-12-03T12:32:56Z",
       "updated_at": "2026-12-03T12:33:16Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.0/Windows-Bash-Sources.tar"
