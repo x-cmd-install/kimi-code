@@ -14,8 +14,8 @@
   srcname: kimi-code-bin
   binname: kimi-code-bin
   visiblename: kimi-code-bin
-  version: 2.7.3
-  origversion: 2.7.3-1
+  version: 2.9.0
+  origversion: 2.9.0-1
   status: newest
   summary: Kimi Code CLI - the starting point for next-gen agents (prebuilt binary)
   maintainers:
@@ -25,7 +25,7 @@
 - repo: chocolatey
   binname: kimi-code
   visiblename: Kimi Code
-  version: 2.7.2
+  version: 2.8.1
   origversion: null
   status: outdated
   summary: Kimi's terminal coding agent from Moonshot AI
@@ -33,7 +33,7 @@
   srcname: misc/kimi-code
   binname: kimi-code
   visiblename: misc/kimi-code
-  version: 2.7.2
+  version: 2.8.1
   origversion: null
   status: outdated
   summary: Coding agent for the terminal, driven by the Kimi models
@@ -44,9 +44,9 @@
 - repo: gentoo_ovl_guru
   srcname: dev-util/kimi-code-bin
   visiblename: dev-util/kimi-code-bin
-  version: 2.6.1
+  version: 2.7.2
   origversion: null
-  status: legacy
+  status: outdated
   summary: Kimi Code CLI, Moonshot AI's command-line coding agent
   maintainers:
     - vowstar@gmail.com
@@ -59,7 +59,7 @@
   visiblename: dev-util/kimi-code-bin
   version: 2.6.3
   origversion: null
-  status: outdated
+  status: legacy
   summary: Kimi Code CLI, Moonshot AI's command-line coding agent
   maintainers:
     - vowstar@gmail.com
@@ -70,16 +70,16 @@
 - repo: homebrew
   srcname: kimi-code
   visiblename: kimi-code
-  version: 2.7.2
+  version: 2.9.0
   origversion: null
-  status: outdated
+  status: newest
   summary: AI coding agent for your terminal
 - repo: liguros_develop
   srcname: dev-util/kimi-code-bin
   visiblename: dev-util/kimi-code-bin
   version: 2.6.3
   origversion: null
-  status: outdated
+  status: legacy
   summary: Kimi Code CLI, Moonshot AI's command-line coding agent
   maintainers:
     - vowstar@gmail.com
@@ -90,9 +90,9 @@
 - repo: liguros_develop
   srcname: dev-util/kimi-code-bin
   visiblename: dev-util/kimi-code-bin
-  version: 2.6.1
+  version: 2.7.2
   origversion: null
-  status: legacy
+  status: outdated
   summary: Kimi Code CLI, Moonshot AI's command-line coding agent
   maintainers:
     - vowstar@gmail.com
@@ -138,8 +138,8 @@
     - kimi-code-debuginfo
     - kimi-code-debugsource
   visiblename: kimi-code
-  version: 2.7.0
-  origversion: 2.7.0-1.1
+  version: 2.7.3
+  origversion: 2.7.3-1.1
   status: outdated
   summary: Command-line agentic coding assistant powered by Kimi models
   licenses:
@@ -150,8 +150,8 @@
   subrepo: main
   binname: kimi-code
   visiblename: kimi-code
-  version: 2.6.3
+  version: 2.9.0
   origversion: null
-  status: outdated
+  status: newest
   licenses:
     - MIT
