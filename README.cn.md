@@ -32,28 +32,28 @@ x install kimi-code
 
 ## 发布
 
-- **最新版本**: `kimi-code-desktop@1.6.1-canary.20261204032434-3f47582` (2026-12-03)
+- **最新版本**: `kimi-code-desktop@1.7.0-canary.20261206032536-c2dcfe7` (2026-12-03)
 - **最近提交**: 2026-12-05
 - **Release 含资产**: 18 个
 
 ## 流行度
 
-- **Star**: 8,361 · **Fork**: 1,430 · **开放 issue**: 1,850 · **贡献者**: 69
+- **Star**: 8,363 · **Fork**: 1,432 · **开放 issue**: 1,852 · **贡献者**: 69
 
 ## 累计统计
 
-- **发布数**: 170 · **已合并 PR**: 2725 · **开放 PR**: 599 · **已关闭 issue**: 458 · **开放 issue**: 1392 · **提交数**: 2482
+- **发布数**: 171 · **已合并 PR**: 2726 · **开放 PR**: 602 · **已关闭 issue**: 459 · **开放 issue**: 1393 · **提交数**: 2483
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 81 | 827 | 135 | 30 | 163 | 682 |
-| last60d | 2026-10-06 | 89 | 1052 | 210 | 47 | 350 | 854 |
-| 90d | 2026-09-06 | 97 | 1281 | 242 | 77 | 545 | 1058 |
-| last180d | 2026-06-08 | 100 | 2473 | 581 | 334 | 1319 | 2237 |
-| 360d | 2025-12-10 | 100 | 2724 | 599 | 458 | 1392 | 2482 |
-| last720d | 2024-12-15 | 100 | 2724 | 599 | 458 | 1392 | 2482 |
+| 30d | 2026-11-06 | 81 | 818 | 136 | 29 | 161 | 0 |
+| last60d | 2026-10-07 | 90 | 1053 | 213 | 47 | 349 | 0 |
+| 90d | 2026-09-07 | 98 | 1261 | 245 | 75 | 533 | 0 |
+| last180d | 2026-06-09 | 100 | 2459 | 581 | 330 | 1315 | 0 |
+| 360d | 2025-12-11 | 100 | 2725 | 602 | 459 | 1393 | 0 |
+| last720d | 2024-12-16 | 100 | 2725 | 602 | 459 | 1393 | 2483 |
 
 ## Release 资产
 
@@ -78,6 +78,15 @@ x install kimi-code
 | [latest.yml](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/latest.yml) | 349 B | `other` |
 | [Windows-Bash-Sources.tar](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.6.0/Windows-Bash-Sources.tar) | 303.1 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/kimi-code) 上共有 **14** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**9** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `2.9.0` | ✅ latest |
+| openSUSE Tumbleweed | `2.7.3` | ⚠️ outdated |
+
 ## 改进这些数据
 
 kimi-code 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `kimi-code` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -87,4 +96,4 @@ kimi-code 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261205.yml` · 2026-12-05T09:31:25Z._
+_数据快照: `data/card/261206.yml` · 2026-12-06T08:31:35Z._
