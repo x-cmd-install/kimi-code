@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 843,
       "digest": "sha256:ee7464edb6b4d17b7a16513f641fb4996b2dad65626bc088329182db590b3b32",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-12-07T13:01:43Z",
       "updated_at": "2026-12-07T13:01:44Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.1/builder-debug.yml"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 116867152,
       "digest": "sha256:ca96c6c2b1be26b17d28f112810e758b05d4a3d2bf8e0d297f1d145da58f2ae2",
-      "download_count": 27,
+      "download_count": 39,
       "created_at": "2026-12-07T13:01:34Z",
       "updated_at": "2026-12-07T13:01:40Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.1/KimiCode-1.6.1-linux-amd64.deb"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 145190473,
       "digest": "sha256:a11ea3fd37e203b3d24c9bbfb8df1d03b1f5ae1d7d42468c8ffbb66b8b8b586a",
-      "download_count": 28,
+      "download_count": 39,
       "created_at": "2026-12-07T13:01:34Z",
       "updated_at": "2026-12-07T13:01:40Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.1/KimiCode-1.6.1-linux-x86_64.AppImage"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 104208089,
       "digest": "sha256:3b6b53ce00a21bd3244555f379b3ee1ac180773f5b400e8fdfb019942b3d91d2",
-      "download_count": 42,
+      "download_count": 44,
       "created_at": "2026-12-07T13:01:34Z",
       "updated_at": "2026-12-07T13:01:40Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.1/KimiCode-1.6.1-linux-x86_64.rpm"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 141776110,
       "digest": "sha256:6808ef9eed33f60261f7918c32d7c3a6f5fb950c5420753d0d46e51b6a268bff",
-      "download_count": 29,
+      "download_count": 35,
       "created_at": "2026-12-07T13:01:34Z",
       "updated_at": "2026-12-07T13:01:42Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.1/KimiCode-1.6.1-mac-arm64.dmg"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 149714,
       "digest": "sha256:b9c79235826810d3eae2ddad4268b5398622e4aab322d3eb816c5f2058b86d71",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-07T13:01:34Z",
       "updated_at": "2026-12-07T13:01:34Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.1/KimiCode-1.6.1-mac-arm64.dmg.blockmap"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 140174681,
       "digest": "sha256:60ad4c4edfd69d2584d7095d05fa49311ea140aeade628cb56d25bc219a9f767",
-      "download_count": 4,
+      "download_count": 17,
       "created_at": "2026-12-07T13:01:35Z",
       "updated_at": "2026-12-07T13:01:41Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.1/KimiCode-1.6.1-mac-arm64.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 147704540,
       "digest": "sha256:8c403dd0df96e89e1d591b270f3fabf4a5bdc1eaa937510a02cd09c25f3b9247",
-      "download_count": 6,
+      "download_count": 8,
       "created_at": "2026-12-07T13:01:41Z",
       "updated_at": "2026-12-07T13:01:49Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.1/KimiCode-1.6.1-mac-x64.dmg"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 146144618,
       "digest": "sha256:78cbe8450612b6f2ddd23307c99cb50bcb15b4d56958272bb7f3be915309b498",
-      "download_count": 4,
+      "download_count": 9,
       "created_at": "2026-12-07T13:01:42Z",
       "updated_at": "2026-12-07T13:01:49Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.1/KimiCode-1.6.1-mac-x64.zip"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 152687872,
       "digest": "sha256:47252ef6338277fa3831c3b24a317ccf9de7f7e0437e3a00dbb771558172578b",
-      "download_count": 34,
+      "download_count": 85,
       "created_at": "2026-12-07T13:01:42Z",
       "updated_at": "2026-12-07T13:01:49Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.1/KimiCode-1.6.1-win-x64.exe"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 717,
       "digest": "sha256:726cf001d534d84dd9210f7eea3972b4036c8d0a24c42581754523bd03c13b40",
-      "download_count": 9,
+      "download_count": 15,
       "created_at": "2026-12-07T13:01:44Z",
       "updated_at": "2026-12-07T13:01:45Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.1/latest-linux.yml"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 855,
       "digest": "sha256:4bcc4bf43ee8fc6d34472de83daaf0cf0410d20184c14b000904646a5140a036",
-      "download_count": 4,
+      "download_count": 8,
       "created_at": "2026-12-07T13:01:45Z",
       "updated_at": "2026-12-07T13:01:46Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.1/latest-mac.yml"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 349,
       "digest": "sha256:cae0d49d635070e2a2abe28752b5a8ae7a84e87c52d20c6290740fdb0efdff86",
-      "download_count": 7,
+      "download_count": 9,
       "created_at": "2026-12-07T13:01:47Z",
       "updated_at": "2026-12-07T13:01:47Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.1/latest.yml"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 317843968,
       "digest": "sha256:30f53acf237c4a3ea80501c4fcc7955a2f135c076f95ffd357f69197bf343637",
-      "download_count": 14,
+      "download_count": 18,
       "created_at": "2026-12-07T13:01:42Z",
       "updated_at": "2026-12-07T13:01:54Z",
       "browser_download_url": "https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop%401.6.1/Windows-Bash-Sources.tar"
