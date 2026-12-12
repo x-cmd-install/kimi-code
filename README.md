@@ -32,28 +32,28 @@ Total: **1,297,332** lines of code across **6225** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `kimi-code-desktop@1.7.1-canary.20261211032504-482a458` (2026-12-10)
-- **Last commit**: 2026-12-11
+- **Latest**: `kimi-code-desktop@1.7.1-canary.20261212062741-2c23a7c` (2026-12-10)
+- **Last commit**: 2026-12-12
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 8,413 · **Forks**: 1,448 · **Open issues**: 1,877 · **Contributors**: 69
+- **Stars**: 8,424 · **Forks**: 1,450 · **Open issues**: 1,880 · **Contributors**: 69
 
 ## Totals (cumulative)
 
-- **Releases**: 188 · **Merged PRs**: 2890 · **Open PRs**: 625 · **Closed issues**: 469 · **Open issues**: 1408 · **Commits**: 2635
+- **Releases**: 189 · **Merged PRs**: 2891 · **Open PRs**: 627 · **Closed issues**: 469 · **Open issues**: 1411 · **Commits**: 2636
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 96 | 905 | 147 | 35 | 164 | 763 |
-| last60d | 2026-10-12 | 100 | 1201 | 233 | 52 | 349 | 985 |
-| 90d | 2026-09-12 | 100 | 1363 | 260 | 78 | 532 | 1132 |
-| last180d | 2026-06-14 | 100 | 2568 | 594 | 324 | 1303 | 2296 |
-| 360d | 2025-12-16 | 100 | 2889 | 625 | 469 | 1408 | 2635 |
-| last720d | 2024-12-21 | 100 | 2889 | 625 | 469 | 1408 | 2635 |
+| 30d | 2026-11-12 | 97 | 886 | 145 | 34 | 158 | 764 |
+| last60d | 2026-10-13 | 100 | 1198 | 233 | 52 | 347 | 986 |
+| 90d | 2026-09-13 | 100 | 1363 | 261 | 78 | 528 | 1133 |
+| last180d | 2026-06-15 | 100 | 2549 | 591 | 320 | 1302 | 2297 |
+| 360d | 2025-12-17 | 100 | 2890 | 627 | 469 | 1411 | 2636 |
+| last720d | 2024-12-22 | 100 | 2890 | 627 | 469 | 1411 | 2636 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for kimi-code lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:12:40Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:11:42Z._
