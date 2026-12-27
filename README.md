@@ -14,15 +14,15 @@ x install kimi-code
 
 ## Code insight
 
-Total: **1,627,801** lines of code across **7757** files in the top 5 languages.
+Total: **1,642,003** lines of code across **7856** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 1,485,771 | 8,306 | 158,675 | 7211 |
-| Json | 50,720 | 0 | 3 | 159 |
-| JavaScript | 36,027 | 6 | 2,959 | 272 |
-| Yaml | 22,987 | 11 | 1,885 | 5 |
-| Tsx | 14,429 | 0 | 1,335 | 110 |
+| TypeScript | 1,498,838 | 8,331 | 160,010 | 7306 |
+| Json | 50,782 | 0 | 3 | 159 |
+| JavaScript | 36,935 | 6 | 3,017 | 274 |
+| Yaml | 22,990 | 11 | 1,885 | 5 |
+| Tsx | 14,591 | 0 | 1,367 | 112 |
 
 ## Source
 
@@ -32,28 +32,28 @@ Total: **1,627,801** lines of code across **7757** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `kimi-code-desktop@1.9.0-canary.20261225211823-be117e0` (2026-12-23)
-- **Last commit**: 2026-12-26
+- **Latest**: `kimi-code-desktop@1.9.0-canary.20261227022320-5196b4b` (2026-12-23)
+- **Last commit**: 2026-12-27
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 8,495 · **Forks**: 1,471 · **Open issues**: 1,958 · **Contributors**: 73
+- **Stars**: 8,498 · **Forks**: 1,471 · **Open issues**: 1,961 · **Contributors**: 73
 
 ## Totals (cumulative)
 
-- **Releases**: 224 · **Merged PRs**: 3545 · **Open PRs**: 618 · **Closed issues**: 553 · **Open issues**: 1405 · **Commits**: 3261
+- **Releases**: 225 · **Merged PRs**: 3619 · **Open PRs**: 620 · **Closed issues**: 567 · **Open issues**: 1394 · **Commits**: 3334
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 88 | 1104 | 175 | 51 | 99 | 1077 |
-| last60d | 2026-10-27 | 100 | 1746 | 236 | 98 | 281 | 1537 |
-| 90d | 2026-09-27 | 100 | 1886 | 272 | 121 | 441 | 1643 |
-| last180d | 2026-06-29 | 100 | 3011 | 542 | 362 | 1226 | 2732 |
-| 360d | 2025-12-31 | 100 | 3544 | 618 | 553 | 1405 | 3259 |
-| last720d | 2025-01-05 | 100 | 3544 | 618 | 553 | 1405 | 3261 |
+| 30d | 2026-11-27 | 86 | 1118 | 175 | 57 | 95 | 909 |
+| last60d | 2026-10-28 | 100 | 1808 | 237 | 107 | 267 | 1551 |
+| 90d | 2026-09-28 | 100 | 1951 | 273 | 132 | 425 | 1704 |
+| last180d | 2026-06-30 | 100 | 3064 | 544 | 374 | 1207 | 2667 |
+| 360d | 2026-01-01 | 100 | 3618 | 620 | 567 | 1394 | 3332 |
+| last720d | 2025-01-06 | 100 | 3618 | 620 | 567 | 1394 | 3334 |
 
 ## Release assets
 
@@ -78,15 +78,6 @@ Total: **1,627,801** lines of code across **7757** files in the top 5 languages.
 | [latest.yml](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0/latest.yml) | 349 B | `other` |
 | [Windows-Bash-Sources.tar](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.0/Windows-Bash-Sources.tar) | 303.1 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **15** distros on [repology.org](https://repology.org/project/kimi-code). **6** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.11.0` | ✅ latest |
-| openSUSE Tumbleweed | `2.7.3` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for kimi-code lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kimi-code` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +87,4 @@ Install metadata for kimi-code lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T07:02:33Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:51:41Z._
