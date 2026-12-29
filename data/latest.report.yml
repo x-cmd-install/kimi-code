@@ -2,31 +2,31 @@ about:
   description: "Kimi Code CLI  —  The Starting Point for Next-Gen Agents"
   license: MIT
   homepage: https://www.kimi.com/code/docs/
-  head: 2019fa3
+  head: d850a16
   archived: false
-  latestVersion: "kimi-code-desktop@1.9.0-canary.20261228022356-fb475a2"
+  latestVersion: "kimi-code-desktop@1.9.0-canary.20261229022333-ad911e3"
   latestRelease: "@moonshot-ai/kimi-code@2.11.1"
-  latestPrerelease: "kimi-code-desktop@1.9.0-canary.20261228022356-fb475a2"
-  collectedAt: 2026-12-28T07:50:20Z
+  latestPrerelease: "kimi-code-desktop@1.9.0-canary.20261229022333-ad911e3"
+  collectedAt: 2026-12-29T08:21:11Z
 timeline:
   created: 2026-05-22
-  lastCommit: 2026-12-28
-  lastVersion: 2026-12-28
+  lastCommit: 2026-12-29
+  lastVersion: 2026-12-29
   lastRelease: 2026-12-27
-  lastPrerelease: 2026-12-28
+  lastPrerelease: 2026-12-29
 popularity:
-  star: 8505
-  watcher: 39
-  fork: 1472
-  release: 226
+  star: 8519
+  watcher: 40
+  fork: 1475
+  release: 228
   contributor: 74
-  pullRequest: 5350
-  issue: 1968
+  pullRequest: 5413
+  issue: 1973
 language:
-  TypeScript: 67088017
-  Vue: 3751362
+  TypeScript: 67565105
+  Vue: 3794070
   JavaScript: 1963780
-  CSS: 160736
+  CSS: 161334
   C: 37456
   Shell: 26919
   Objective-C++: 16198
@@ -40,74 +40,74 @@ language:
   Swift: 1614
   Makefile: 693
   Dockerfile: 389
-totalBytes: 73107827
+totalBytes: 73628221
 recent:
   last30d:
-    since: 2026-11-28
-    release: 85
-    mergedPR: 1168
-    openPR: 159
+    since: 2026-11-29
+    release: 86
+    mergedPR: 1212
+    openPR: 157
     closedIssue: 56
-    openIssue: 99
-    commit: 970
+    openIssue: 93
+    commit: 1016
   last60d:
-    since: 2026-10-29
+    since: 2026-10-30
     release: 100
-    mergedPR: 1852
-    openPR: 225
-    closedIssue: 108
-    openIssue: 265
-    commit: 1612
+    mergedPR: 1883
+    openPR: 229
+    closedIssue: 109
+    openIssue: 262
+    commit: 1658
   last90d:
-    since: 2026-09-29
+    since: 2026-09-30
     release: 100
-    mergedPR: 2009
-    openPR: 261
+    mergedPR: 2054
+    openPR: 266
     closedIssue: 133
-    openIssue: 423
-    commit: 1765
+    openIssue: 422
+    commit: 1811
   last180d:
-    since: 2026-07-01
+    since: 2026-07-02
     release: 100
-    mergedPR: 3103
-    openPR: 529
-    closedIssue: 376
-    openIssue: 1204
-    commit: 2728
+    mergedPR: 3123
+    openPR: 533
+    closedIssue: 372
+    openIssue: 1201
+    commit: 2774
   last360d:
-    since: 2026-01-02
+    since: 2026-01-03
     release: 100
-    mergedPR: 3680
-    openPR: 610
-    closedIssue: 572
-    openIssue: 1396
-    commit: 3393
+    mergedPR: 3727
+    openPR: 615
+    closedIssue: 574
+    openIssue: 1399
+    commit: 3439
   last720d:
-    since: 2025-01-07
+    since: 2025-01-08
     release: 100
-    mergedPR: 3680
-    openPR: 610
-    closedIssue: 572
-    openIssue: 1396
-    commit: 3395
+    mergedPR: 3727
+    openPR: 615
+    closedIssue: 574
+    openIssue: 1399
+    commit: 3441
 total:
-  release: 226
-  mergedPR: 3681
-  openPR: 610
-  closedIssue: 572
-  openIssue: 1396
-  commit: 3395
+  release: 228
+  mergedPR: 3728
+  openPR: 615
+  closedIssue: 574
+  openIssue: 1399
+  commit: 3441
 ---
 path: /home/runner/.x-repo/github.com/MoonshotAI/kimi-code
-collectedAt: 2026-12-28T07:51:12Z
+collectedAt: 2026-12-29T08:21:47Z
 loc:
   TypeScript:
-    code: 1527740
-    comments: 8369
-    blanks: 162276
-    files: 7375
+    code: 1537760
+    comments: 8409
+    blanks: 163145
+    files: 7408
   Json:
-    code: 50807
+    code: 50877
     comments: 0
     blanks: 3
     files: 159
@@ -117,9 +117,9 @@ loc:
     blanks: 3064
     files: 279
   Yaml:
-    code: 23001
+    code: 23002
     comments: 11
-    blanks: 1887
+    blanks: 1888
     files: 5
   Tsx:
     code: 14591
@@ -127,20 +127,20 @@ loc:
     blanks: 1367
     files: 112
   Vue:
-    code: 9530
-    comments: 152
-    blanks: 1089
-    files: 405
+    code: 9746
+    comments: 153
+    blanks: 1104
+    files: 410
   Css:
-    code: 3989
+    code: 4016
     comments: 518
-    blanks: 288
+    blanks: 292
     files: 37
   Svg:
-    code: 822
+    code: 834
     comments: 3
     blanks: 2
-    files: 147
+    files: 150
   C:
     code: 714
     comments: 11
@@ -193,7 +193,7 @@ loc:
     files: 1
   Toml:
     code: 99
-    comments: 495
+    comments: 496
     blanks: 97
     files: 4
   Makefile:
@@ -213,20 +213,20 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 24700
-    blanks: 12955
-    files: 363
+    comments: 24721
+    blanks: 12971
+    files: 362
   Text:
     code: 0
-    comments: 16585
+    comments: 16606
     blanks: 1067
     files: 28
 total:
-  code: 1771062
-  comments: 51335
-  blanks: 191494
-  files: 8961
+  code: 1782308
+  comments: 51467
+  blanks: 192466
+  files: 9001
 ---
 
 ---
-{"id":499295916,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOSkt1e84dwqas","tag_name":"kimi-code-desktop@1.8.1","target_commitish":"main","name":"Kimi Code Desktop 1.8.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-27T07:01:36Z","updated_at":"2026-12-27T08:06:04Z","published_at":"2026-12-27T08:06:04Z","assets":[{"id":951052040,"node_id":"RA_kwDOSkt1e844r-cI","name":"builder-debug.yml","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/yaml","state":"uploaded","size":841,"digest":"sha256:0eda0e587d5d254c1a2d788eabdae4e44f02de4cc86a93225d1ac92cd481d8cc","download_count":3,"created_at":"2026-12-27T08:01:05Z","updated_at":"2026-12-27T08:01:06Z"},{"id":951050429,"node_id":"RA_kwDOSkt1e844r-C9","name":"KimiCode-1.8.1-linux-amd64.deb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":117169032,"digest":"sha256:261e7a708cff6a41923f165a43f55ae80815e222d98b1ce0b06b4a2552839286","download_count":22,"created_at":"2026-12-27T08:00:45Z","updated_at":"2026-12-27T08:00:50Z"},{"id":951050426,"node_id":"RA_kwDOSkt1e844r-C6","name":"KimiCode-1.8.1-linux-x86_64.AppImage","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/vnd.appimage","state":"uploaded","size":145301122,"digest":"sha256:e507f35da085bdb0c867f32a892b4b34444330579822b2d92cdc05a4ff98c4a8","download_count":19,"created_at":"2026-12-27T08:00:45Z","updated_at":"2026-12-27T08:01:01Z"},{"id":951050424,"node_id":"RA_kwDOSkt1e844r-C4","name":"KimiCode-1.8.1-linux-x86_64.rpm","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-rpm","state":"uploaded","size":104315029,"digest":"sha256:b0e593897a3c97b33cad50a29d3a531ddb9b5f5c492f174798fc6867d4035b77","download_count":10,"created_at":"2026-12-27T08:00:45Z","updated_at":"2026-12-27T08:00:50Z"},{"id":951070565,"node_id":"RA_kwDOSkt1e844sC9l","name":"KimiCode-1.8.1-mac-arm64.dmg","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-apple-diskimage","state":"uploaded","size":141913990,"digest":"sha256:89d2cecc905385001d811d1475adbbe0d1b7c6e408ba0330d883dadaebecab55","download_count":14,"created_at":"2026-12-27T08:05:48Z","updated_at":"2026-12-27T08:06:03Z"},{"id":951050427,"node_id":"RA_kwDOSkt1e844r-C7","name":"KimiCode-1.8.1-mac-arm64.dmg.blockmap","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":149404,"digest":"sha256:618b2a2fdcb2504c0239a35fcb24bac04777549cd4d9fc73e93c21609d2be8d9","download_count":5,"created_at":"2026-12-27T08:00:45Z","updated_at":"2026-12-27T08:00:45Z"},{"id":951050501,"node_id":"RA_kwDOSkt1e844r-EF","name":"KimiCode-1.8.1-mac-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":140283974,"digest":"sha256:983d93faea5e3328978233e4aef440cb984ddfca9f8ed7e674cc1772b5bddb97","download_count":4,"created_at":"2026-12-27T08:00:45Z","updated_at":"2026-12-27T08:00:50Z"},{"id":951050800,"node_id":"RA_kwDOSkt1e844r-Iw","name":"KimiCode-1.8.1-mac-arm64.zip.blockmap","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":148012,"digest":"sha256:e700a9b7b94008aa48d496a923e70e103ea1e5c2029f08d3858aabb883c776c2","download_count":5,"created_at":"2026-12-27T08:00:50Z","updated_at":"2026-12-27T08:00:50Z"},{"id":951050836,"node_id":"RA_kwDOSkt1e844r-JU","name":"KimiCode-1.8.1-mac-x64.dmg","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-apple-diskimage","state":"uploaded","size":147819186,"digest":"sha256:5be729a852895b57fceb44bbd29223f5ef30b2bea5d4690cd9b058a7bfbc66b1","download_count":9,"created_at":"2026-12-27T08:00:50Z","updated_at":"2026-12-27T08:01:05Z"},{"id":951050859,"node_id":"RA_kwDOSkt1e844r-Jr","name":"KimiCode-1.8.1-mac-x64.dmg.blockmap","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":154416,"digest":"sha256:2784c0d843c9363fc7cd2b68ee776b9f1b1174d88ffb5f74dc4ab49a59a07368","download_count":5,"created_at":"2026-12-27T08:00:51Z","updated_at":"2026-12-27T08:00:51Z"},{"id":951050864,"node_id":"RA_kwDOSkt1e844r-Jw","name":"KimiCode-1.8.1-mac-x64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":146253897,"digest":"sha256:31e75370332929cca7ecd00eb5cb50baab139d3ff72c327c6cbc92201f174c6d","download_count":4,"created_at":"2026-12-27T08:00:51Z","updated_at":"2026-12-27T08:01:06Z"},{"id":951050912,"node_id":"RA_kwDOSkt1e844r-Kg","name":"KimiCode-1.8.1-mac-x64.zip.blockmap","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":153802,"digest":"sha256:692b76123207c6691fe9166d5415d05ea2688a50e87df5c3ac22969a54e5f586","download_count":4,"created_at":"2026-12-27T08:00:52Z","updated_at":"2026-12-27T08:00:52Z"},{"id":951050975,"node_id":"RA_kwDOSkt1e844r-Lf","name":"KimiCode-1.8.1-win-x64.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":152758152,"digest":"sha256:a8c5e295eb1c01deeca824b2e870e4b3188bb6132aa5210c510fee35758bbf86","download_count":60,"created_at":"2026-12-27T08:00:52Z","updated_at":"2026-12-27T08:01:09Z"},{"id":951051730,"node_id":"RA_kwDOSkt1e844r-XS","name":"KimiCode-1.8.1-win-x64.exe.blockmap","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":159143,"digest":"sha256:25ceeb318cb27a6b73b4ca03dc72e995bc34246c8629f934c5fbc25ac105afa1","download_count":4,"created_at":"2026-12-27T08:01:01Z","updated_at":"2026-12-27T08:01:02Z"},{"id":951052079,"node_id":"RA_kwDOSkt1e844r-cv","name":"latest-linux.yml","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/yaml","state":"uploaded","size":717,"digest":"sha256:a3eac2913dc312d32da17e311cec91c0c471cffa14c7c2c0b12f644cae3251c5","download_count":9,"created_at":"2026-12-27T08:01:06Z","updated_at":"2026-12-27T08:01:06Z"},{"id":951052113,"node_id":"RA_kwDOSkt1e844r-dR","name":"latest-mac.yml","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/yaml","state":"uploaded","size":855,"digest":"sha256:d928b872fbb6ac7a05c7516f62eab791b3354e1741a3e3e11f05e8ee4a6ea8b1","download_count":6,"created_at":"2026-12-27T08:01:07Z","updated_at":"2026-12-27T08:01:07Z"},{"id":951052122,"node_id":"RA_kwDOSkt1e844r-da","name":"latest.yml","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/yaml","state":"uploaded","size":349,"digest":"sha256:04d2275ae8118eaa214239ea870b578979a770ad09bbe3c5f4e94b5092fb54c2","download_count":9,"created_at":"2026-12-27T08:01:07Z","updated_at":"2026-12-27T08:01:07Z"},{"id":951051798,"node_id":"RA_kwDOSkt1e844r-YW","name":"Windows-Bash-Sources.tar","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-tar","state":"uploaded","size":317844480,"digest":"sha256:d6aab1f62985a372d8e98768b3f50727f5688ebe69906958e2ac6a17cd6c8aef","download_count":12,"created_at":"2026-12-27T08:01:02Z","updated_at":"2026-12-27T08:01:12Z"}],"body":"## 1.8.1\n\n### Patch Changes\n\n- [#7334](https://github.com/MoonshotAI/kimi-code/pull/7334) [`9775320`](https://github.com/MoonshotAI/kimi-code/commit/9775320b6ccd91065b237fbe9933484a46f7fb3b) Thanks [@RealKai42](https://github.com/RealKai42)! - Optimize prompts\n\n[Windows Bash sources](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.1/Windows-Bash-Sources.tar)\n","reactions":{"total_count":2,"+1":0,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":2}}
+{"id":499295916,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOSkt1e84dwqas","tag_name":"kimi-code-desktop@1.8.1","target_commitish":"main","name":"Kimi Code Desktop 1.8.1","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-27T07:01:36Z","updated_at":"2026-12-27T08:06:04Z","published_at":"2026-12-27T08:06:04Z","assets":[{"id":951052040,"node_id":"RA_kwDOSkt1e844r-cI","name":"builder-debug.yml","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/yaml","state":"uploaded","size":841,"digest":"sha256:0eda0e587d5d254c1a2d788eabdae4e44f02de4cc86a93225d1ac92cd481d8cc","download_count":4,"created_at":"2026-12-27T08:01:05Z","updated_at":"2026-12-27T08:01:06Z"},{"id":951050429,"node_id":"RA_kwDOSkt1e844r-C9","name":"KimiCode-1.8.1-linux-amd64.deb","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-debian-package","state":"uploaded","size":117169032,"digest":"sha256:261e7a708cff6a41923f165a43f55ae80815e222d98b1ce0b06b4a2552839286","download_count":37,"created_at":"2026-12-27T08:00:45Z","updated_at":"2026-12-27T08:00:50Z"},{"id":951050426,"node_id":"RA_kwDOSkt1e844r-C6","name":"KimiCode-1.8.1-linux-x86_64.AppImage","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/vnd.appimage","state":"uploaded","size":145301122,"digest":"sha256:e507f35da085bdb0c867f32a892b4b34444330579822b2d92cdc05a4ff98c4a8","download_count":24,"created_at":"2026-12-27T08:00:45Z","updated_at":"2026-12-27T08:01:01Z"},{"id":951050424,"node_id":"RA_kwDOSkt1e844r-C4","name":"KimiCode-1.8.1-linux-x86_64.rpm","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-rpm","state":"uploaded","size":104315029,"digest":"sha256:b0e593897a3c97b33cad50a29d3a531ddb9b5f5c492f174798fc6867d4035b77","download_count":12,"created_at":"2026-12-27T08:00:45Z","updated_at":"2026-12-27T08:00:50Z"},{"id":951070565,"node_id":"RA_kwDOSkt1e844sC9l","name":"KimiCode-1.8.1-mac-arm64.dmg","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-apple-diskimage","state":"uploaded","size":141913990,"digest":"sha256:89d2cecc905385001d811d1475adbbe0d1b7c6e408ba0330d883dadaebecab55","download_count":20,"created_at":"2026-12-27T08:05:48Z","updated_at":"2026-12-27T08:06:03Z"},{"id":951050427,"node_id":"RA_kwDOSkt1e844r-C7","name":"KimiCode-1.8.1-mac-arm64.dmg.blockmap","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":149404,"digest":"sha256:618b2a2fdcb2504c0239a35fcb24bac04777549cd4d9fc73e93c21609d2be8d9","download_count":5,"created_at":"2026-12-27T08:00:45Z","updated_at":"2026-12-27T08:00:45Z"},{"id":951050501,"node_id":"RA_kwDOSkt1e844r-EF","name":"KimiCode-1.8.1-mac-arm64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":140283974,"digest":"sha256:983d93faea5e3328978233e4aef440cb984ddfca9f8ed7e674cc1772b5bddb97","download_count":8,"created_at":"2026-12-27T08:00:45Z","updated_at":"2026-12-27T08:00:50Z"},{"id":951050800,"node_id":"RA_kwDOSkt1e844r-Iw","name":"KimiCode-1.8.1-mac-arm64.zip.blockmap","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":148012,"digest":"sha256:e700a9b7b94008aa48d496a923e70e103ea1e5c2029f08d3858aabb883c776c2","download_count":5,"created_at":"2026-12-27T08:00:50Z","updated_at":"2026-12-27T08:00:50Z"},{"id":951050836,"node_id":"RA_kwDOSkt1e844r-JU","name":"KimiCode-1.8.1-mac-x64.dmg","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-apple-diskimage","state":"uploaded","size":147819186,"digest":"sha256:5be729a852895b57fceb44bbd29223f5ef30b2bea5d4690cd9b058a7bfbc66b1","download_count":11,"created_at":"2026-12-27T08:00:50Z","updated_at":"2026-12-27T08:01:05Z"},{"id":951050859,"node_id":"RA_kwDOSkt1e844r-Jr","name":"KimiCode-1.8.1-mac-x64.dmg.blockmap","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":154416,"digest":"sha256:2784c0d843c9363fc7cd2b68ee776b9f1b1174d88ffb5f74dc4ab49a59a07368","download_count":5,"created_at":"2026-12-27T08:00:51Z","updated_at":"2026-12-27T08:00:51Z"},{"id":951050864,"node_id":"RA_kwDOSkt1e844r-Jw","name":"KimiCode-1.8.1-mac-x64.zip","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":146253897,"digest":"sha256:31e75370332929cca7ecd00eb5cb50baab139d3ff72c327c6cbc92201f174c6d","download_count":4,"created_at":"2026-12-27T08:00:51Z","updated_at":"2026-12-27T08:01:06Z"},{"id":951050912,"node_id":"RA_kwDOSkt1e844r-Kg","name":"KimiCode-1.8.1-mac-x64.zip.blockmap","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":153802,"digest":"sha256:692b76123207c6691fe9166d5415d05ea2688a50e87df5c3ac22969a54e5f586","download_count":4,"created_at":"2026-12-27T08:00:52Z","updated_at":"2026-12-27T08:00:52Z"},{"id":951050975,"node_id":"RA_kwDOSkt1e844r-Lf","name":"KimiCode-1.8.1-win-x64.exe","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":152758152,"digest":"sha256:a8c5e295eb1c01deeca824b2e870e4b3188bb6132aa5210c510fee35758bbf86","download_count":89,"created_at":"2026-12-27T08:00:52Z","updated_at":"2026-12-27T08:01:09Z"},{"id":951051730,"node_id":"RA_kwDOSkt1e844r-XS","name":"KimiCode-1.8.1-win-x64.exe.blockmap","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":159143,"digest":"sha256:25ceeb318cb27a6b73b4ca03dc72e995bc34246c8629f934c5fbc25ac105afa1","download_count":4,"created_at":"2026-12-27T08:01:01Z","updated_at":"2026-12-27T08:01:02Z"},{"id":951052079,"node_id":"RA_kwDOSkt1e844r-cv","name":"latest-linux.yml","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/yaml","state":"uploaded","size":717,"digest":"sha256:a3eac2913dc312d32da17e311cec91c0c471cffa14c7c2c0b12f644cae3251c5","download_count":13,"created_at":"2026-12-27T08:01:06Z","updated_at":"2026-12-27T08:01:06Z"},{"id":951052113,"node_id":"RA_kwDOSkt1e844r-dR","name":"latest-mac.yml","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/yaml","state":"uploaded","size":855,"digest":"sha256:d928b872fbb6ac7a05c7516f62eab791b3354e1741a3e3e11f05e8ee4a6ea8b1","download_count":8,"created_at":"2026-12-27T08:01:07Z","updated_at":"2026-12-27T08:01:07Z"},{"id":951052122,"node_id":"RA_kwDOSkt1e844r-da","name":"latest.yml","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/yaml","state":"uploaded","size":349,"digest":"sha256:04d2275ae8118eaa214239ea870b578979a770ad09bbe3c5f4e94b5092fb54c2","download_count":17,"created_at":"2026-12-27T08:01:07Z","updated_at":"2026-12-27T08:01:07Z"},{"id":951051798,"node_id":"RA_kwDOSkt1e844r-YW","name":"Windows-Bash-Sources.tar","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/x-tar","state":"uploaded","size":317844480,"digest":"sha256:d6aab1f62985a372d8e98768b3f50727f5688ebe69906958e2ac6a17cd6c8aef","download_count":18,"created_at":"2026-12-27T08:01:02Z","updated_at":"2026-12-27T08:01:12Z"}],"body":"## 1.8.1\n\n### Patch Changes\n\n- [#7334](https://github.com/MoonshotAI/kimi-code/pull/7334) [`9775320`](https://github.com/MoonshotAI/kimi-code/commit/9775320b6ccd91065b237fbe9933484a46f7fb3b) Thanks [@RealKai42](https://github.com/RealKai42)! - Optimize prompts\n\n[Windows Bash sources](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.8.1/Windows-Bash-Sources.tar)\n","reactions":{"total_count":2,"+1":0,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":2}}
