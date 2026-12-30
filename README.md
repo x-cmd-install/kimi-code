@@ -14,14 +14,14 @@ x install kimi-code
 
 ## Code insight
 
-Total: **1,682,209** lines of code across **7963** files in the top 5 languages.
+Total: **1,691,410** lines of code across **8008** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 1,537,760 | 8,409 | 163,145 | 7408 |
-| Json | 50,877 | 0 | 3 | 159 |
-| JavaScript | 37,844 | 6 | 3,064 | 279 |
-| Yaml | 23,002 | 11 | 1,888 | 5 |
+| TypeScript | 1,545,543 | 8,443 | 164,040 | 7442 |
+| Json | 51,108 | 0 | 3 | 172 |
+| JavaScript | 37,934 | 33 | 3,043 | 277 |
+| Yaml | 22,975 | 11 | 1,888 | 5 |
 | Tsx | 14,591 | 0 | 1,367 | 112 |
 
 ## Source
@@ -32,28 +32,28 @@ Total: **1,682,209** lines of code across **7963** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `kimi-code-desktop@1.9.0-canary.20261229022333-ad911e3` (2026-12-27)
-- **Last commit**: 2026-12-29
+- **Latest**: `kimi-code-desktop@1.9.0-canary.20261230022318-cae91a2` (2026-12-27)
+- **Last commit**: 2026-12-30
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 8,519 · **Forks**: 1,475 · **Open issues**: 1,973 · **Contributors**: 74
+- **Stars**: 8,522 · **Forks**: 1,475 · **Open issues**: 1,982 · **Contributors**: 74
 
 ## Totals (cumulative)
 
-- **Releases**: 228 · **Merged PRs**: 3728 · **Open PRs**: 615 · **Closed issues**: 574 · **Open issues**: 1399 · **Commits**: 3441
+- **Releases**: 231 · **Merged PRs**: 3812 · **Open PRs**: 628 · **Closed issues**: 577 · **Open issues**: 1405 · **Commits**: 3515
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 86 | 1212 | 157 | 56 | 93 | 1016 |
-| last60d | 2026-10-30 | 100 | 1883 | 229 | 109 | 262 | 1658 |
-| 90d | 2026-09-30 | 100 | 2054 | 266 | 133 | 422 | 1811 |
-| last180d | 2026-07-02 | 100 | 3123 | 533 | 372 | 1201 | 2774 |
-| 360d | 2026-01-03 | 100 | 3727 | 615 | 574 | 1399 | 3439 |
-| last720d | 2025-01-08 | 100 | 3727 | 615 | 574 | 1399 | 3441 |
+| 30d | 2026-11-30 | 88 | 1265 | 164 | 57 | 98 | 1090 |
+| last60d | 2026-10-31 | 100 | 1966 | 234 | 110 | 265 | 1732 |
+| 90d | 2026-10-01 | 100 | 2138 | 280 | 133 | 422 | 1885 |
+| last180d | 2026-07-03 | 100 | 3188 | 543 | 374 | 1205 | 2848 |
+| 360d | 2026-01-04 | 100 | 3811 | 628 | 577 | 1405 | 3513 |
+| last720d | 2025-01-09 | 100 | 3811 | 628 | 577 | 1405 | 3515 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for kimi-code lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:22:14Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:33:06Z._
