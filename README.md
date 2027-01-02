@@ -32,28 +32,28 @@ Total: **1,714,852** lines of code across **8166** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `kimi-code-desktop@1.10.0-canary.20270101022417-cfff8cf` (2026-12-30)
+- **Latest**: `kimi-code-desktop@1.10.0-canary.20270102022320-fb9d7e3` (2026-12-30)
 - **Last commit**: 2027-01-01
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 8,536 · **Forks**: 1,478 · **Open issues**: 1,992 · **Contributors**: 74
+- **Stars**: 8,535 · **Forks**: 1,479 · **Open issues**: 1,992 · **Contributors**: 74
 
 ## Totals (cumulative)
 
-- **Releases**: 235 · **Merged PRs**: 3913 · **Open PRs**: 630 · **Closed issues**: 582 · **Open issues**: 1410 · **Commits**: 3610
+- **Releases**: 236 · **Merged PRs**: 3913 · **Open PRs**: 629 · **Closed issues**: 584 · **Open issues**: 1408 · **Commits**: 3610
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 88 | 1303 | 166 | 58 | 101 | 1185 |
-| last60d | 2026-11-02 | 100 | 2054 | 228 | 113 | 253 | 1827 |
-| 90d | 2026-10-03 | 100 | 2239 | 281 | 135 | 422 | 1980 |
-| last180d | 2026-07-05 | 100 | 3272 | 544 | 372 | 1202 | 2943 |
-| 360d | 2026-01-06 | 100 | 3912 | 630 | 582 | 1410 | 3608 |
-| last720d | 2025-01-11 | 100 | 3912 | 630 | 582 | 1410 | 3610 |
+| 30d | 2026-12-03 | 86 | 1221 | 164 | 56 | 96 | 1185 |
+| last60d | 2026-11-03 | 100 | 2043 | 227 | 111 | 242 | 1827 |
+| 90d | 2026-10-04 | 100 | 2239 | 280 | 135 | 421 | 1980 |
+| last180d | 2026-07-06 | 100 | 3240 | 541 | 371 | 1197 | 2943 |
+| 360d | 2026-01-07 | 100 | 3912 | 629 | 584 | 1408 | 3608 |
+| last720d | 2025-01-12 | 100 | 3912 | 629 | 584 | 1408 | 3610 |
 
 ## Release assets
 
@@ -78,6 +78,15 @@ Total: **1,714,852** lines of code across **8166** files in the top 5 languages.
 | [latest.yml](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0/latest.yml) | 349 B | `other` |
 | [Windows-Bash-Sources.tar](https://github.com/MoonshotAI/kimi-code/releases/download/kimi-code-desktop@1.9.0/Windows-Bash-Sources.tar) | 303.1 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **15** distros on [repology.org](https://repology.org/project/kimi-code). **3** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.12.0` | ✅ latest |
+| openSUSE Tumbleweed | `2.7.3` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for kimi-code lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `kimi-code` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +96,4 @@ Install metadata for kimi-code lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T08:05:57Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T07:24:22Z._
