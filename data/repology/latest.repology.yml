@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: kimi-code
+  visiblename: kimi-code
+  version: 2.12.0
+  origversion: null
+  status: newest
+  summary: AI coding agent for your terminal
 - repo: aur
   srcname: kimi-code
   binname: kimi-code
@@ -14,8 +21,8 @@
   srcname: kimi-code-bin
   binname: kimi-code-bin
   visiblename: kimi-code-bin
-  version: 2.11.0
-  origversion: 2.11.0-1
+  version: 2.12.0
+  origversion: 2.12.0-1
   status: newest
   summary: Kimi Code CLI - the starting point for next-gen agents (prebuilt binary)
   maintainers:
@@ -25,7 +32,7 @@
 - repo: chocolatey
   binname: kimi-code
   visiblename: Kimi Code
-  version: 2.10.1
+  version: 2.11.1
   origversion: null
   status: outdated
   summary: Kimi's terminal coding agent from Moonshot AI
@@ -33,7 +40,7 @@
   srcname: misc/kimi-code
   binname: kimi-code
   visiblename: misc/kimi-code
-  version: 2.10.2
+  version: 2.11.1
   origversion: null
   status: outdated
   summary: Coding agent for the terminal, driven by the Kimi models
@@ -46,7 +53,7 @@
   visiblename: dev-util/kimi-code-bin
   version: 2.11.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Kimi Code CLI, Moonshot AI's command-line coding agent
   maintainers:
     - vowstar@gmail.com
@@ -67,13 +74,6 @@
     - MIT
   categories:
     - dev-util
-- repo: homebrew
-  srcname: kimi-code
-  visiblename: kimi-code
-  version: 2.11.0
-  origversion: null
-  status: newest
-  summary: AI coding agent for your terminal
 - repo: liguros_develop
   srcname: dev-util/kimi-code-bin
   visiblename: dev-util/kimi-code-bin
@@ -92,7 +92,7 @@
   visiblename: dev-util/kimi-code-bin
   version: 2.11.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Kimi Code CLI, Moonshot AI's command-line coding agent
   maintainers:
     - vowstar@gmail.com
@@ -150,7 +150,7 @@
   subrepo: main
   binname: kimi-code
   visiblename: kimi-code
-  version: 2.11.0
+  version: 2.12.0
   origversion: null
   status: newest
   licenses:
@@ -159,9 +159,9 @@
   srcname: kimi-code-bin
   binname: kimi-code-bin
   visiblename: kimi-code-bin
-  version: 2.11.0
-  origversion: 2.11.0-1
-  status: newest
+  version: 2.11.1
+  origversion: 2.11.1-1
+  status: outdated
   summary: Kimi Code CLI - the starting point for next-gen agents (prebuilt binary)
   maintainers:
     - colegeming@aur
